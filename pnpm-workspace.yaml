@@ -1,0 +1,3 @@
+allowBuilds:
+  '@journeyapps/wa-sqlite': set this to true or false
+  '@tailwindcss/oxide': true
